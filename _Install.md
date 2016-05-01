@@ -1,19 +1,12 @@
-## MADscan on Mac from the beginning
+##Requirement
 
+* gtk+ (GUI toolkit)
+* Go language
+* go-gtk
+* GoMADScan
 
-### GOPATH
-Set \$GOPATH appropriately. I assume that \$GOPATH directory contains
-
-* GOPATH/
-	* bin/
-	* pkg/
-	* src/
-
-If you set GOPATH to \$HOME/work, type the command as below.
+After the installation of Go language, you can download GoMADScan using a command line as below.
 
 ```
-mkdir $HOME/work
-export GOPATH=$HOME/work
+go get github.com/carushi/GoMADScan
 ```
-Reference: [golang.org](https://golang.org/doc/code.html).
-
