@@ -1,14 +1,14 @@
 ##MacでLet's GoMADScan!
 
 ###必要なもの
-* Homebrew-パッケージ管理ソフトウェア
+* <b>Homebrew</b> パッケージ管理ソフトウェア
         * 今回は以下のソフトウェアのダウンロードに用います
-	* Go language...プログラミング言語環境
-	* Git...github（このウェブサイト）にあるライブラリを簡単にダウンロードするために必要
-	* Pkgconfig...mac OS Xでのライブラリ管理ソフトウェア（go-gtkのインストールで必要）
-	* gtk+ GUI(Graphical User Interface)用ツールキット
-* go-gtk Go言語ベースのGUIライブラリ
-* GoMADScan
+	* <b>Go language</b> プログラミング言語環境
+	* <b>Git</b> github（このウェブサイト）にあるライブラリを簡単にダウンロードするために必要
+	* <b>Pkgconfig</b> Mac OS Xでのライブラリ管理ソフトウェア（go-gtkのインストールで必要）
+	* <b>gtk+</b> GUI(Graphical User Interface)用ツールキット
+* <b>go-gtk</b> Go言語ベースのGUIライブラリ
+* <b>GoMADScan</b>
 
 #### 1 Terminal(ターミナル)起動
 Application -> Utility -> Terminal
