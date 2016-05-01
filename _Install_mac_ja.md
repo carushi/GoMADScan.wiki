@@ -35,7 +35,7 @@ $ brew update
 * 途中でXcodeのdeveloper toolのインストールが求められたら、OKしてインストールしてください。
 * [もしbrew doctorでWarningが出たら](#Error2)
 
-#### 3 Homebrewを使って必要なソフトウェアののインストール
+#### <u>3 Homebrewを使って必要なソフトウェアのインストール</u>
 
 ```
 $ brew install git
@@ -48,7 +48,7 @@ $ brew install gtksourceview #go-gtkが完全にコンパイルされないだ�
 
 * [もしエラーが発生したら](#Error3)
 
-#### 4 <u>Go言語の設定</u>　
+#### <u>4 Go言語の設定</u>　
 
 * GOPATHという、go getコマンドによってダウンロードしたライブラリが入る先を設定します。
 ```
@@ -56,7 +56,7 @@ $ mkdir ~/go
 $ export GOPATH=~/go
 ```
 
-#### 5 GoMADScanのインストール
+#### <u>5 GoMADScanのインストール</u>
 
 ```
 $ go get github.com/carushi/GoMADScan
@@ -64,22 +64,11 @@ $ go get github.com/carushi/GoMADScan
 ```
 
 * [もしエラーが発生したら](#Error4)
-###実行してみる
+#### <u>6 GoMADScanの実行</u>
 
 ```
-$ $GOPATH/bin/MADscan
-Or
-$ MADscan
+$ ~/go/MADscan
 ```
-
-ターミナルを消してしまうとPATH設定が消えてしまうので、つかうときは毎回
-
-```
-$ export GOPATH=~/go
-Or
-$ export PATH=$PATH:~/go/bin
-```
-を打ってから、MADscanを実行してください。
 
 <a name="Error1>##エラー対処（homebrew インストール）</a>
 以下のようなメッセージが出たら
