@@ -4,12 +4,12 @@
 
 * [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action)
  * Acetylation_site_dataset
- * Methylation_site_dataset.gz	236 KB	Fri Apr 08 11:12:02 EDT 2016
- * Phosphorylation_site_dataset.gz	6 MB	Fri Apr 08 11:12:02 EDT 2016
- * Phosphosite_seq.txt.gz	17 MB	Fri Apr 08 11:12:02 EDT 2016
- * Regulatory_sites.gz	807 KB	Fri Apr 08 11:12:02 EDT 2016
- * Sumoylation_site_dataset.gz	27 KB	Fri Apr 08 11:12:02 EDT 2016
- * Ubiquitination_site_dataset.gz
+ * Methylation_site_dataset
+ * Phosphorylation_site_datase
+ * Phosphosite_seq.txt
+ * Regulatory_site
+ * Sumoylation_site_dataset
+ * Ubiquitination_site_datase
 
 ### Example
 
