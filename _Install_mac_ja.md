@@ -153,10 +153,12 @@ sudo chown -R $USER /usr/local/
 * brew install xxのコマンドを入力したのにインストールされなかった（Installedなどのメッセージが出なかった）場合
 ```
 rm -rf /usr/local/.git
+```
+と入力してから再度brew installを入力してみてください。
 
-* 既にインストールされているソフトウェアがあった場合
+* Homebrew以外の手段によって既にインストールされているソフトウェアがあった場合
 ```
 $ brew unlink xx
 $ brew install xx
 ```
-と入力することで、Homebrewによってインストールされたものを優先的に使う
+と入力することで、Homebrewによってインストールされたものを優先的に使うことができます。
