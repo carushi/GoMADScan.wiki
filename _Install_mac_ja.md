@@ -71,7 +71,7 @@ $ go get github.com/carushi/GoMADScan
 $ ~/go/MADscan
 ```
 
-####<a name="Error1>エラー対処（homebrew インストール）</a>
+####<a name="Error1">エラー対処（homebrew インストール）</a>
 以下のようなメッセージが出たら
 
 ```
@@ -82,7 +82,7 @@ This script requires the user xxxx to be an Administrator. If this sucks for you
 これを参考に自分自身をAdminにしてください。
 
 
-####<a name="Error2>エラー対処（brew doctor）</a>
+####<a name="Error2">エラー対処（brew doctor）</a>
 
 　* brew doctorのあとに出るWarningは、Homebrewが入れるソフトウェアによって書き換えられてしまう可能性のあるソフトウェアが表示されます。問題がある場合はどこかに移動させておくか、homebrewで再インストールしましょう。
 
@@ -94,7 +94,7 @@ sudo chown -R $USER /usr/local/
 とWarning内のディレクトリ（この場合/usr/local）を入力して、パスワードを入力してください。
 これによりUSERに対象のディレクトリ書き込み許可が与えられてbrewがインストールしたファイルなどを収納することができます。
 
-####<a name="Error3>エラー対処（brew install）</a>
+####<a name="Error3">エラー対処（brew install）</a>
 
 * brew install xxのコマンドを入力したのにインストールされなかった（Installedなどのメッセージが出なかった）場合
 ```
@@ -109,7 +109,7 @@ $ brew install xx
 ```
 と入力することで、Homebrewによってインストールされたものを優先的に使うことができます。
 
-<a name="Error4>##エラー対処（go get）</a>
+<a name="Error4">##エラー対処（go get）</a>
 * go getコマンドがgo-gtkのダウンロードでエラーを出した場合
 
 ```
