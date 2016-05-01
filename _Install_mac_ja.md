@@ -1,18 +1,21 @@
-##MacでMADscan
+##MacでLet's GoMADScan!
 
 ###必要なもの
-* Homebrew パッケージ管理ソフトウェア、他にもいろいろダウンロードできる
-	* Go language　プログラミング言語、MADscanのもと
-	* Git githubにあるライブラリを簡単にダウンロードするために必要
-	* Pkgconfig go-gtkのインストールで必要
-	* gtk+ guiライブラリ
-* go-gtk go言語ベースのguiライブラリ
-* MADscan
+* Homebrew-パッケージ管理ソフトウェア
+        * 今回は以下のソフトウェアのダウンロードに用います
+	* Go language...プログラミング言語環境
+	* Git...github（このウェブサイト）にあるライブラリを簡単にダウンロードするために必要
+	* Pkgconfig...mac OS Xでのライブラリ管理ソフトウェア（go-gtkのインストールで必要）
+	* gtk+ GUI(Graphical User Interface)用ツールキット
+* go-gtk Go言語ベースのGUIライブラリ
+* GoMADScan
 
 #### 1 Terminal(ターミナル)起動
+Application -> Utility -> Terminal
+もしくは右上の虫眼鏡マークをクリックして、Spotlightから「ターミナル」で検索して起動します。
 
-#### 2 homebrew install
-ターミナルに以下のコマンド($を抜いたもの）を コピー＆ペースト（一行ずつやると失敗しづらい）
+#### 2 Homebrew install
+ターミナルに以下のコマンド($を抜いたもの）を コピー＆ペースト（一行ずつやると失敗しづらい）しエンターを押して実行していきます。
 
 ```
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
@@ -22,23 +25,7 @@ $ brew update
 
 
 
-* もし一行目がこんな感じで動かなかったら
-
-```
-This script requires the user xxxx to be an Administrator. If this sucks for you then you can install Homebrew in your home directory or however you please; please refer to our homepage. If you still want to use this script set your user to be an Administrator in System Preferences or `su' to a non-root user with Administrator privileges.
-```
-
-http://stackoverflow.com/questions/11043394/use-su-in-shell-script
-これを参考に自分自身をAdminにしてください。
-
-<!--```
-$ su
-（パスワード入力）
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
-$ exit
-```
--->
-
+* [もし一行目でエラーが発生したら](#Error1)
 また途中でXcodeのdeveloper toolのインストールが求められるかもしれません。
 OKしてインストールしてください。
 
@@ -136,3 +123,21 @@ Or
 $ export PATH=$PATH:~/go/bin
 ```
 を打ってから、MADscanを実行してください。
+
+<a name="Error1>##エラー対処（home-brew インストール）</a>
+以下のようなメッセージが出たら
+
+```
+This script requires the user xxxx to be an Administrator. If this sucks for you then you can install Homebrew in your home directory or however you please; please refer to our homepage. If you still want to use this script set your user to be an Administrator in System Preferences or `su' to a non-root user with Administrator privileges.
+```
+
+システム環境設定からUsers&Groupsをクリックして、自分自身がAdminになっていることを確認してください。（[参考](http://stackoverflow.com/questions/11043394/use-su-in-shell-script)）
+これを参考に自分自身をAdminにしてください。
+
+<!--```
+$ su
+（パスワード入力）
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
+$ exit
+```
+-->
