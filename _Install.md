@@ -1,4 +1,5 @@
-## MADscan on Mac
+## MADscan on Mac from the beginning
+
 
 ### GOPATH
 Set \$GOPATH appropriately. I assume that \$GOPATH directory contains
