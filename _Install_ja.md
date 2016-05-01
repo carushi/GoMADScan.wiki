@@ -1,0 +1,138 @@
+##MacでMADscan
+
+###必要なもの
+* Homebrew パッケージ管理ソフトウェア、他にもいろいろダウンロードできる
+	* Go language　プログラミング言語、MADscanのもと
+	* Git githubにあるライブラリを簡単にダウンロードするために必要
+	* Pkgconfig go-gtkのインストールで必要
+	* gtk+ guiライブラリ
+* go-gtk go言語ベースのguiライブラリ
+* MADscan
+
+#### 1 Terminal(ターミナル)起動
+
+#### 2 homebrew install
+ターミナルに以下のコマンド($を抜いたもの）を コピー＆ペースト（一行ずつやると失敗しづらい）
+
+```
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
+$ brew doctor
+$ brew update
+```
+
+
+
+* もし一行目がこんな感じで動かなかったら
+
+```
+This script requires the user xxxx to be an Administrator. If this sucks for you then you can install Homebrew in your home directory or however you please; please refer to our homepage. If you still want to use this script set your user to be an Administrator in System Preferences or `su' to a non-root user with Administrator privileges.
+```
+
+http://stackoverflow.com/questions/11043394/use-su-in-shell-script
+これを参考に自分自身をAdminにしてください。
+
+<!--```
+$ su
+（パスワード入力）
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
+$ exit
+```
+-->
+
+また途中でXcodeのdeveloper toolのインストールが求められるかもしれません。
+OKしてインストールしてください。
+
+<!--（コマンドならxcode-select --install）
+-->
+* もし三行目でWarningが出たら
+
+brew doctorでWarningが出たソフトウェアは、上書きされる可能性がありますのでお気をつけください。再びインストールすれば問題ありません。
+
+またもし"Warning: /usr/local/ isn't writable. ..."などのエラーメッセージがでましたら
+
+```
+sudo chown -R $USER /usr/local/
+```
+とタイプしてパスワードを入力してください。
+
+#### 3 pkgconfig, git、go等のインストール
+
+```
+$ brew install git
+$ brew install go
+$ brew intsall pkgconfig
+$ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+$ brew install gtk+
+$ brew install gtksourceview #go-gtkが完全にコンパイルされないだけなのでなくてもよい
+```
+
+
+#### 4 GOPATH　(go getしたライブラリが入る先を設定）
+
+```
+$ mkdir ~/go
+$ export GOPATH=~/go
+```
+
+#### 5 MADscanのインストール
+
+```
+$ go get github.com/carushi/MADscan
+
+```
+
+* 上がgo-gtkのダウンロードで止まってうまくいかない場合
+
+```
+$ cd $GOPATH/src/github.com/mattn/go-gtk
+$ make
+```
+をタイプしたあともう一度 go get
+
+* さらにうまくいかない場合
+
+```
+$ cd $GOPATH/src/github.com/mattn/
+$ rm -r go-gtk
+$ git clone https://github.com/mattn/go-gtk
+$ cd go-gtk
+$ rm .gitmodules
+$ make
+```
+
+をタイプしたあともう一度 go get
+
+* さらにうまくいかない場合
+
+```
+$ cd $GOPATH/src/github.com/mattn/
+$ rm -r go-gtk
+$ git clone https://github.com/mattn/go-gtk
+$ cd go-gtk
+$ echo "[submodule \"docs\"]
+	path = docs
+	url = https://github.com/mattn/go-gtk.git
+	branch = gh-pages" > .gitmodules
+↑４行同時に貼付ける
+$ git submodule update --init --recursive
+$ git submodule sync
+$ make
+```
+をタイプしたあともう一度 go get
+
+###実行してみる
+
+```
+$ $GOPATH/bin/MADscan
+Or
+$ MADscan
+```
+
+ターミナルを消してしまうとPATH設定が消えてしまうので、つかうときは毎回
+
+```
+$ export GOPATH=~/go
+Or
+$ export PATH=$PATH:~/go/bin
+```
+を打ってから、MADscanを実行してください。
