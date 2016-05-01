@@ -3,11 +3,16 @@
 ###必要なもの
 * <b>Homebrew</b> パッケージ管理ソフトウェア
         * 今回は以下のソフトウェアのダウンロードに用います
-	* <b>Go language</b> プログラミング言語環境
-	* <b>Git</b> github（このウェブサイト）にあるライブラリを簡単にダウンロードするために必要
-	* <b>Pkgconfig</b> Mac OS Xでのライブラリ管理ソフトウェア（go-gtkのインストールで必要）
-	* <b>gtk+</b> GUI(Graphical User Interface)用ツールキット
-* <b>go-gtk</b> Go言語ベースのGUIライブラリ
+	* <b>Go language</b>
+         * プログラミング言語環境
+	* <b>Git</b>
+         * github（このウェブサイト）にあるライブラリを簡単にダウンロードするために必要
+	* <b>Pkgconfig</b>
+         * Mac OS Xでのライブラリ管理ソフトウェア（go-gtkのインストールで必要）
+	* <b>gtk+</b>
+         * GUI(Graphical User Interface)用ツールキット
+* <b>go-gtk</b>
+ * Go言語ベースのGUIライブラリ
 * <b>GoMADScan</b>
 
 #### 1 Terminal(ターミナル)起動
