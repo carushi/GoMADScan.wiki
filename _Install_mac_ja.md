@@ -33,8 +33,6 @@ $ brew update
 
 * [もし一行目でエラーが発生したら](#Error1)
 * 途中でXcodeのdeveloper toolのインストールが求められたら、OKしてインストールしてください。
-<!--（コマンドならxcode-select --install）
--->
 * [もしbrew doctorでWarningが出たら](#Error2)
 
 #### 3 Homebrewを使って必要なソフトウェアののインストール
@@ -48,6 +46,7 @@ $ brew install gtk+
 $ brew install gtksourceview #go-gtkが完全にコンパイルされないだけなのでなくてもよい
 ```
 
+* [もしエラーが発生したら](#Error3)
 
 #### 4 GOPATH　(go getしたライブラリが入る先を設定）
 
@@ -148,3 +147,16 @@ sudo chown -R $USER /usr/local/
 ```
 とWarning内のディレクトリ（この場合/usr/local）を入力して、パスワードを入力してください。
 これによりUSERに対象のディレクトリ書き込み許可が与えられてbrewがインストールしたファイルなどを収納することができます。
+
+<a name="Error3>##エラー対処（brew install）</a>
+
+* brew install xxのコマンドを入力したのにインストールされなかった（Installedなどのメッセージが出なかった）場合
+```
+rm -rf /usr/local/.git
+
+* 既にインストールされているソフトウェアがあった場合
+```
+$ brew unlink xx
+$ brew install xx
+```
+と入力することで、Homebrewによってインストールされたものを優先的に使う
