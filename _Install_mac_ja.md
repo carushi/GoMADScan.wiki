@@ -2,21 +2,21 @@
 
 ###必要なもの
 * <b>Homebrew</b> パッケージ管理ソフトウェア
-        * 今回は以下のソフトウェアのダウンロードに用います
-	* <b>Go language</b>
-         * プログラミング言語環境
-	* <b>Git</b>
-         * github（ここ）にあるライブラリを簡単にダウンロードするために必要
-	* <b>Pkgconfig</b>
-         * Mac OS Xでのライブラリ管理ソフトウェア（go-gtkに必要）
-	* <b>gtk+</b>
-         * GUI(Graphical User Interface)用ツールキット
+ * 今回は以下のソフトウェアのダウンロードに用います
+ * <b>Go language</b>
+ * プログラミング言語環境
+ * <b>Git</b>
+ * github（ここ）にあるライブラリを簡単にダウンロードするために必要
+ * <b>Pkgconfig</b>
+ * Mac OS Xでのライブラリ管理ソフトウェア（go-gtkに必要）
+ * <b>gtk+</b>
+ * GUI(Graphical User Interface)用ツールキット
 * <b>go-gtk</b>
  * Go言語ベースのGUIライブラリ
 * <b>GoMADScan</b>
  * このソフトウェア
 
-#### 1 Terminal(ターミナル)起動
+#### 1 ターミナル起動
 Application -> Utility -> Terminal
 もしくは右上の虫眼鏡マークをクリックして、Spotlightから「ターミナル」で検索して起動します。
 
@@ -32,23 +32,12 @@ $ brew update
 
 
 * [もし一行目でエラーが発生したら](#Error1)
-また途中でXcodeのdeveloper toolのインストールが求められるかもしれません。
-OKしてインストールしてください。
-
+* 途中でXcodeのdeveloper toolのインストールが求められたら、OKしてインストールしてください。
 <!--（コマンドならxcode-select --install）
 -->
-* もし三行目でWarningが出たら
+* [もしbrew doctorでWarningが出たら](#Error2)
 
-brew doctorでWarningが出たソフトウェアは、上書きされる可能性がありますのでお気をつけください。再びインストールすれば問題ありません。
-
-またもし"Warning: /usr/local/ isn't writable. ..."などのエラーメッセージがでましたら
-
-```
-sudo chown -R $USER /usr/local/
-```
-とタイプしてパスワードを入力してください。
-
-#### 3 pkgconfig, git、go等のインストール
+#### 3 Homebrewを使って必要なソフトウェアののインストール
 
 ```
 $ brew install git
@@ -130,7 +119,7 @@ $ export PATH=$PATH:~/go/bin
 ```
 を打ってから、MADscanを実行してください。
 
-<a name="Error1>##エラー対処（home-brew インストール）</a>
+<a name="Error1>##エラー対処（homebrew インストール）</a>
 以下のようなメッセージが出たら
 
 ```
@@ -147,3 +136,15 @@ $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/inst
 $ exit
 ```
 -->
+
+<a name="Error2>##エラー対処（brew doctor）</a>
+
+　* brew doctorのあとに出るWarningは、Homebrewが入れるソフトウェアによって書き換えられてしまう可能性のあるソフトウェアが表示されます。問題がある場合はどこかに移動させておくか、homebrewで再インストールしましょう。
+
+* もし"Warning: /usr/local/ isn't writable. ..."などのエラーメッセージがでたら
+
+```
+sudo chown -R $USER /usr/local/
+```
+とWarning内のディレクトリ（この場合/usr/local）を入力して、パスワードを入力してください。
+これによりUSERに対象のディレクトリ書き込み許可が与えられてbrewがインストールしたファイルなどを収納することができます。
