@@ -71,6 +71,11 @@ $ go get github.com/carushi/GoMADScan
 $ ~/go/MADscan
 ```
 
+
+
+
+
+<h>
 ####<a name="Error1">エラー対処（homebrew インストール）</a>
 以下のようなメッセージが出たら
 
@@ -84,7 +89,7 @@ This script requires the user xxxx to be an Administrator. If this sucks for you
 
 ####<a name="Error2">エラー対処（brew doctor）</a>
 
-　* brew doctorのあとに出るWarningは、Homebrewが入れるソフトウェアによって書き換えられてしまう可能性のあるソフトウェアが表示されます。問題がある場合はどこかに移動させておくか、homebrewで再インストールしましょう。
+* brew doctorのあとに出るWarningは、Homebrewが入れるソフトウェアによって書き換えられてしまう可能性のあるソフトウェアが表示されます。問題がある場合はどこかに移動させておくか、homebrewで再インストールしましょう。
 
 * もし"Warning: /usr/local/ isn't writable. ..."などのエラーメッセージがでたら
 
@@ -109,7 +114,7 @@ $ brew install xx
 ```
 と入力することで、Homebrewによってインストールされたものを優先的に使うことができます。
 
-<a name="Error4">##エラー対処（go get）</a>
+####<a name="Error4">エラー対処（go get）</a>
 * go getコマンドがgo-gtkのダウンロードでエラーを出した場合
 
 ```
