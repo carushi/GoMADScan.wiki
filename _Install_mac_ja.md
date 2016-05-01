@@ -17,11 +17,11 @@
  * このソフトウェア
 
 #### <u>1 ターミナル起動</u>
-Application -> Utility -> Terminal
-もしくは右上の虫眼鏡マークをクリックして、Spotlightから「ターミナル」で検索して起動します。
+* Application -> Utility -> Terminal
+* もしくは右上の虫眼鏡マークをクリックして、Spotlightから「ターミナル」で検索して起動します。
 
 #### <u>2 Homebrew install</u>
-ターミナルに以下のコマンド($を抜いたもの）を コピー＆ペースト（一行ずつやると失敗しづらい）しエンターを押して実行していきます。
+* ターミナルに以下のコマンド($を抜いたもの）を コピー＆ペースト（一行ずつやると失敗しづらい）しエンターを押して実行していきます。
 
 ```
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
@@ -48,59 +48,22 @@ $ brew install gtksourceview #go-gtkが完全にコンパイルされないだ�
 
 * [もしエラーが発生したら](#Error3)
 
-#### 4 GOPATH　(go getしたライブラリが入る先を設定）
+#### 4 <u>Go言語の設定</u>　
 
+* GOPATHという、go getコマンドによってダウンロードしたライブラリが入る先を設定します。
 ```
 $ mkdir ~/go
 $ export GOPATH=~/go
 ```
 
-#### 5 MADscanのインストール
+#### 5 GoMADScanのインストール
 
 ```
-$ go get github.com/carushi/MADscan
+$ go get github.com/carushi/GoMADScan
 
 ```
 
-* 上がgo-gtkのダウンロードで止まってうまくいかない場合
-
-```
-$ cd $GOPATH/src/github.com/mattn/go-gtk
-$ make
-```
-をタイプしたあともう一度 go get
-
-* さらにうまくいかない場合
-
-```
-$ cd $GOPATH/src/github.com/mattn/
-$ rm -r go-gtk
-$ git clone https://github.com/mattn/go-gtk
-$ cd go-gtk
-$ rm .gitmodules
-$ make
-```
-
-をタイプしたあともう一度 go get
-
-* さらにうまくいかない場合
-
-```
-$ cd $GOPATH/src/github.com/mattn/
-$ rm -r go-gtk
-$ git clone https://github.com/mattn/go-gtk
-$ cd go-gtk
-$ echo "[submodule \"docs\"]
-	path = docs
-	url = https://github.com/mattn/go-gtk.git
-	branch = gh-pages" > .gitmodules
-↑４行同時に貼付ける
-$ git submodule update --init --recursive
-$ git submodule sync
-$ make
-```
-をタイプしたあともう一度 go get
-
+* [もしエラーが発生したら](#Error4)
 ###実行してみる
 
 ```
@@ -162,3 +125,43 @@ $ brew unlink xx
 $ brew install xx
 ```
 と入力することで、Homebrewによってインストールされたものを優先的に使うことができます。
+
+<a name="Error4>##エラー対処（go get）</a>
+* go getコマンドがgo-gtkのダウンロードでエラーを出した場合
+
+```
+$ cd $GOPATH/src/github.com/mattn/go-gtk
+$ make
+$ go get github.com/carushi/GoMADScan
+```
+
+* さらにうまくいかない場合
+
+```
+$ cd $GOPATH/src/github.com/mattn/
+$ rm -rf go-gtk
+$ git clone https://github.com/mattn/go-gtk
+$ cd go-gtk
+$ rm .gitmodules
+$ make
+$ go get github.com/carushi/GoMADScan
+```
+
+* さらにうまくいかない場合
+
+```
+$ cd $GOPATH/src/github.com/mattn/
+$ rm -rf go-gtk
+$ git clone https://github.com/mattn/go-gtk
+$ cd go-gtk
+$ echo "[submodule \"docs\"]
+	path = docs
+	url = https://github.com/mattn/go-gtk.git
+	branch = gh-pages" > .gitmodules
+↑４行同時に貼付ける
+$ git submodule update --init --recursive
+$ git submodule sync
+$ make
+$ go get github.com/carushi/GoMADScan
+```
+
