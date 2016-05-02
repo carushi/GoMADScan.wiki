@@ -74,7 +74,7 @@ $ ~/go/MADscan
 ```
 
 
-
+---
 
 
 <h>
@@ -85,8 +85,8 @@ $ ~/go/MADscan
 This script requires the user xxxx to be an Administrator. If this sucks for you then you can install Homebrew in your home directory or however you please; please refer to our homepage. If you still want to use this script set your user to be an Administrator in System Preferences or `su' to a non-root user with Administrator privileges.
 ```
 
-システム環境設定からUsers&Groupsをクリックして、自分自身がAdminになっていることを確認してください。（[Reference](http://stackoverflow.com/questions/11043394/use-su-in-shell-script)）
-これを参考に自分自身をAdminにしてください。
+システム環境設定からUsers&Groupsをクリックして、自分自身がAdminになっていることを確認してください。（[これ](http://stackoverflow.com/questions/11043394/use-su-in-shell-script)
+を参考に自分自身をAdminにしてください。）
 
 
 ####<a name="Error2">エラー対処（brew doctor）</a>
