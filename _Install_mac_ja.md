@@ -158,6 +158,5 @@ $ go get github.com/carushi/GoMADScan
 ```
 
 これらのコマンドを実行してもインストールがうまくいかない場合は
-
-kawaguchi - rs {at} cb.k.u-tokyo.ac.jp
-までご連絡ください。
+kawaguchi - rs {at} cb.k.u-tokyo.ac.jpまでご連絡ください。
+また現れたエラーメッセージでウェブ検索をしてみると、対応策が見つかることがあります。
