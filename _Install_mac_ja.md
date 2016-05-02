@@ -72,7 +72,7 @@ $ go get github.com/carushi/GoMADScan
 ```
 $ ~/go/bin/GoMADScan
 ```
-もしくはGoMADScanという名前の実行ファイルをダブルクリックしてください。
+もしくはGoMADScanという名前の実行ファイルを検索してダブルクリックしてください。
 
 ---
 
