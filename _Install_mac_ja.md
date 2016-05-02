@@ -99,7 +99,7 @@ This script requires the user xxxx to be an Administrator. If this sucks for you
 sudo chown -R $USER /usr/local/
 ```
 とWarning内のディレクトリ（この場合/usr/local）を入力して、パスワードを入力してください。
-これによりUSERに対象のディレクトリ書き込み許可が与えられてbrewがインストールしたファイルなどを収納することができます。
+これによりUSERに対象のディレクトリへのアクセス許可が与えられるので、brewがインストールしたファイルなどを収納することができます。
 
 ####<a name="Error3">エラー対処（brew install）</a>
 
