@@ -1,3 +1,11 @@
+## Just try
+
+* Push run button, then GoMADScan writes the result of extraction about keywords in "Ras_gene_list.txt" from the sample (Sample_modification_site) to the file "output.txt".
+* The files are located in $GOPATH/src/github.com/carushi/GoMADScan/data directory.
+* If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_on_mac_osx_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan.
+* You will see the result message in the text box at bottom of GoMADScan interface.
+
+
 ## Download input file
 
 ### Download PhosphoSite Plus database
