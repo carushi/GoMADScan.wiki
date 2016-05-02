@@ -108,6 +108,7 @@ sudo chown -R $USER /usr/local/
 rm -rf /usr/local/.git
 ```
 と入力してから再度brew installを入力してみてください。
+rmはファイルを消すコマンドですので、打ち間違いがないか十分に確認してから実行してください。
 
 * Homebrew以外の手段によって既にインストールされているソフトウェアがあった場合
 ```
@@ -136,6 +137,7 @@ $ rm .gitmodules
 $ make
 $ go get github.com/carushi/GoMADScan
 ```
+rmはファイルを消すコマンドですので、打ち間違いがないか十分に確認してから実行してください。
 
 * さらにうまくいかない場合
 
