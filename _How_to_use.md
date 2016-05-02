@@ -31,17 +31,17 @@
 	* It should contain each keyword in a single line such as the sample of Ras gene list.
 5. Set column position
 	* 0: search all columns, 1: search 1st column, ...
-        * PhosphoSitePlus has an information of
+        * PhosphoSitePlus database has the information of
           * protein name at the 1st column
           * protein access id at the 2nd column
           * gene name at the 3rd column
           * organism name at the 7th column
           * domain name at the 9th column
           * etcetc...
-6. Check "Ignore lower/upper case" for more flexible search 
+6. Check "Ignore lower/upper case" or "Partial matching" for more flexible search.
 7. Push Run button!
 
-## Write keyword file
+## Write your own keyword file
 ex) 
 ```
 Ras
@@ -50,4 +50,4 @@ Arf
 ...
 ```
 
-* MADscan also supports '\n', '\r', and '\r\n' as a newline character.
+* GoMADScan supports the file of ".txt" extension.
