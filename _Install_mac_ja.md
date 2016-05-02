@@ -157,3 +157,7 @@ $ make
 $ go get github.com/carushi/GoMADScan
 ```
 
+これらのコマンドを実行してもインストールがうまくいかない場合は
+
+kawaguchi - rs {at} cb.k.u-tokyo.ac.jp
+までご連絡ください。
