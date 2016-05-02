@@ -42,7 +42,7 @@ $ brew update
 ```
 $ brew install git
 $ brew install go
-$ brew intsall pkgconfig
+$ brew install pkgconfig
 $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 $ brew install gtk+
 $ brew install gtksourceview #go-gtkが完全にコンパイルされないだけなのでなくてもよい
