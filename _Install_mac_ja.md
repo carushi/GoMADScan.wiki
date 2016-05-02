@@ -62,7 +62,6 @@ $ export GOPATH=~/go
 
 ```
 $ go get github.com/carushi/GoMADScan
-
 ```
 
 * [もしエラーが発生したら](#Error4)
