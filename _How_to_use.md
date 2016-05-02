@@ -1,15 +1,17 @@
-## Just try
+## Just try!
 
-* Push run button, then GoMADScan writes the result to the file "output.txt"
- * extraction about keywords in "Ras_gene_list.txt" from the sample (Sample_modification_site)
- * The files are located in $GOPATH/src/github.com/carushi/GoMADScan/data directory.
- * If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan.
-* You will see the result message in the text box at bottom of GoMADScan interface.
+<b>Push run button</b>, then GoMADScan will take place a word scanning using these files:
+1. Ras\_gene\_list.txt as keyword
+2. Sample\_gene\_list.txt as input
+3. output.txt as output.
+The files are located in the source directory.
+* Usually it is $GOPATH/src/github.com/carushi/GoMADScan/data.
+* If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan.
+* You can see the message "GoMADScan found 1 modification sites." in the text box.
 
 ## Try with PhosphoSitePlus database
 
-### Download PhosphoSite Plus database
-* [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action)
+Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action) such as
  * Acetylation_site_dataset
  * Methylation_site_dataset
  * Phosphorylation_site_datase
