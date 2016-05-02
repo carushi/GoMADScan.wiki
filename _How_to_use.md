@@ -1,29 +1,26 @@
 ## Just try
 
-* Push run button, then GoMADScan writes the result of extraction about keywords in "Ras_gene_list.txt" from the sample (Sample_modification_site) to the file "output.txt".
-* The files are located in $GOPATH/src/github.com/carushi/GoMADScan/data directory.
-* If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan.
+* Push run button, then GoMADScan writes the result to the file "output.txt"
+ * extraction about keywords in "Ras_gene_list.txt" from the sample (Sample_modification_site)
+ * The files are located in $GOPATH/src/github.com/carushi/GoMADScan/data directory.
+ * If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan.
 * You will see the result message in the text box at bottom of GoMADScan interface.
 
-
-## Download input file
+## Try with PhosphoSitePlus database
 
 ### Download PhosphoSite Plus database
-
 * [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action)
  * Acetylation_site_dataset
  * Methylation_site_dataset
  * Phosphorylation_site_datase
- * Phosphosite_seq.txt
- * Regulatory_site
  * Sumoylation_site_dataset
  * Ubiquitination_site_datase
 
 ### Example
 
 1. Start MADscan
-	* Type "MADscan" in your terminal
-	* Or click "MADscan" in \$GOPATH/bin directory.
+	* Type "GoMADScan" in your terminal
+	* Or click "GoMADScan" binary file in $GOPATH/bin/GoMADScan.
 2. Choose input (database) file
 	* default: MADscan/data/Sample\_modification\_site
 	* tab or character delimited file (specified in ``Select delimiter'' button)
@@ -31,9 +28,16 @@
 	* default: MADscan/data/output.txt
 4. Choose keyword file
 	* default: MADscan/data/Ras\_gene\_list.txt
-	* It should contain each keyword in a single line such as gene id.
+	* It should contain each keyword in a single line such as the sample of Ras gene list.
 5. Set column position
 	* 0: search all columns, 1: search 1st column, ...
+        * PhosphoSitePlus has an information of
+          * protein name at the 1st column
+          * protein access id at the 2nd column
+          * gene name at the 3rd column
+          * organism name at the 7th column
+          * domain name at the 9th column
+          * etcetc...
 6. Check "Ignore lower/upper case" for more flexible search 
 7. Push Run button!
 
