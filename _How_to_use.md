@@ -40,6 +40,8 @@
           * etcetc...
 6. Check "Ignore lower/upper case" or "Partial matching" for more flexible search.
 7. Push Run button!
+8. For rescanning, please change the name of output file
+          * such as output2.txt, output3.txt, or any names as you like
 
 ## Write your own keyword file
 ex) 
