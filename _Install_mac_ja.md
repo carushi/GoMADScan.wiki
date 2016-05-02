@@ -70,9 +70,9 @@ $ go get github.com/carushi/GoMADScan
 #### <u>6 GoMADScanの実行</u>
 
 ```
-$ ~/go/MADscan
+$ ~/go/bin/GoMADScan
 ```
-
+もしくはGoMADScanという名前の実行ファイルをダブルクリックしてください。
 
 ---
 
