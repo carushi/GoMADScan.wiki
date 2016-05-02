@@ -53,3 +53,4 @@ Arf
 ```
 
 * GoMADScan supports the file of ".txt" extension.
+* If you use Microsoft Word, please save your file as type ".txt" from the drop down list.
