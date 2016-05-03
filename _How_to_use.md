@@ -13,7 +13,8 @@ These files are located in the source directory.
 
 ## Try with PhosphoSitePlus database
 
-Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action) such as
+Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action).
+Then click the downloaded file (.gz) for decompressionto The downloaded file was compressed 
  * Acetylation_site_dataset
  * Methylation_site_dataset
  * Phosphorylation_site_datase
@@ -29,7 +30,7 @@ Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download
 ~/go/bin/GoMADScan
 ```
 
-	* If you set $GOPATH, type "$GOPATH/bin/GoMADScan".
+        * If you set $GOPATH, type "$GOPATH/bin/GoMADScan".
 2. <b>Choose input (database) file</b>
 	* default: MADscan/data/Sample\_modification\_site
         * select downloaded PhosphoSitePlus dataset from "Choose input button".
