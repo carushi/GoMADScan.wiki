@@ -34,7 +34,7 @@ brew update
 * [If an error occurs at the 1st line](#Error1)
 * Please download a developer tool of Xcode when required.
  * For OS X v10.6 or before, you may need to install "Xcode" from App store.
- * Xcode requires a large size of disk space.
+ * Xcode requires a large size of disk space (more than several GB in usual).
 * [If "brew doctor" outputs Warning](#Error2)
 
 #### <u>3 Install applications using Homebrew</u>
