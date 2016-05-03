@@ -49,7 +49,7 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
  * Format: tab or character delimited file (specified in ``Select delimiter'' button)
  * Select <b>PhosphoSitePlus dataset</b> (decompressed, not .gz file) from "Choose input button".
 
-<b>3 Choose keyword file</b>
+<b>3 Choose keyword (gene list) file</b>
  * Default: Ras\_gene\_list.txt
  * Format: one keyword in a single line such as the sample of Ras\_gene\_list.txt.
 
