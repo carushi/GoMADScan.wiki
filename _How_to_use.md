@@ -13,9 +13,10 @@ These files are located in the source directory.
 
 ## Try with PhosphoSitePlus database
 
-Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action).
-Then please decompress the downloaded file (convert xx_site_dataset.gz to xx_site_dataset).
-* Click the downloaded file (.gz) for decompression at the case of mac OS X.
+* <b>Download PhosphoSitePlus database </b> from [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action).
+* <b>Decompress the downloaded file <b>
+ * Convert xx_site_dataset.gz to xx_site_dataset.
+ * Click the downloaded file (.gz) for decompression at the case of mac OS X.
 
 We show example modification types stored in PhosphoSitePlus:
  * Acetylation
