@@ -28,13 +28,13 @@ We show example modification types stored in PhosphoSitePlus:
 ### Example
 
 1. <b>Start MADscan</b>
-        * Open "Terminal" (see [Install](https://github.com/carushi/GoMADScan/wiki/_Install_mac)).
-	* Type a command as below and <enter> button.
+ * Open "Terminal" (see [Install](https://github.com/carushi/GoMADScan/wiki/_Install_mac)).
+ * Type a command as below and <enter> button.
 
 ```
 ~/go/bin/GoMADScan
 ```
-Or type "$GOPATH/bin/GoMADScan".
+ * Or type "$GOPATH/bin/GoMADScan".
 
 2. <b>Choose input (database) file</b>
  * Default: MADscan/data/Sample\_modification\_site
