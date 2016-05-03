@@ -74,7 +74,7 @@ Or find an executable file "GoMADScan".
 
 ---
 
-#### <u>7 Reinstall a newer GoMADScan</u>
+#### Reinstall a newer GoMADScan
 
 ```
 export GOPATH=~/go
