@@ -42,7 +42,9 @@ Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download
           * organism name at the 7th column
           * domain name at the 9th column
           * etcetc...
-6. <b>Check "Ignore lower/upper case" or "Partial matching"</b> for more flexible search.
+6. <b>Check more options for more flexible search</b>
+        * "Ignore lower/upper case"
+        * "Partial matching or Perfect matching"
 7. <b>Push Run button</b>
 8. <b>Change the name of output file for rescanning</b>
           * such as output2.txt, output3.txt, or any names as you like
