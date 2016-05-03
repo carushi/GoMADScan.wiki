@@ -37,33 +37,33 @@ We show example modification types stored in PhosphoSitePlus:
 Or type "$GOPATH/bin/GoMADScan".
 
 2. <b>Choose input (database) file</b>
-	* default: MADscan/data/Sample\_modification\_site
-	* format: tab or character delimited file (specified in ``Select delimiter'' button)
-        * select <b>PhosphoSitePlus dataset</b> (decompressed, not .gz file) from "Choose input button".
+ * Default: MADscan/data/Sample\_modification\_site
+ * Format: tab or character delimited file (specified in ``Select delimiter'' button)
+ * Select <b>PhosphoSitePlus dataset</b> (decompressed, not .gz file) from "Choose input button".
 3. <b>Choose keyword file</b>
-	* default: MADscan/data/Ras\_gene\_list.txt
-	* format: one keyword in a single line such as the sample of Ras\_gene\_list.txt.
+ * Default: MADscan/data/Ras\_gene\_list.txt
+ * Format: one keyword in a single line such as the sample of Ras\_gene\_list.txt.
 4. <b>Choose output file</b>
-	* default: MADscan/data/output.txt
-        * You can also specify any file name at the text box (at the right side of "Choose output file" button).
+ * Default: MADscan/data/output.txt
+ * You can also specify any file name at the text box (at the right side of "Choose output file" button).
 5. <b>Set column position</b>
-	* 0: search all columns, 1: search 1st column, ...
-        * default: extract the lines including one of the keywords at any column
-        * PhosphoSitePlus database has the information of
-          * <u>protein name</u> at the 1st column
-          * protein access id at the 2nd column
-          * <u>gene name</u> at the 3rd column
-          * organism name at the 7th column
-          * domain name at the 9th column
-          * etcetc...
+ * 0: search all columns, 1: search 1st column, ...
+ * Default: extract the lines including one of the keywords at any column
+ * PhosphoSitePlus database has the information of
+  * <u>Protein name</u> at the 1st column
+  * Protein access id at the 2nd column
+  * <u>Gene name</u> at the 3rd column
+  * Organism name at the 7th column
+  * Domain name at the 9th column
+  * etcetc...
 6. <b>Check more options for more flexible search</b>
         * "Ignore lower/upper case"
         * "Partial matching or Perfect matching"
 7. <b>Push Run button</b>
 8. <b>See the result</b>
-        * find output file from Finder or Spotlight (an icon of magnifying glass) and open it.
-8. <b>Change the name of output file for rescanning</b>
-          * such as output2.txt, output3.txt, or any names as you like
+ * Find output file from Finder or Spotlight (an icon of magnifying glass) and open it.
+9. <b>Change the name of output file for rescanning</b>
+ * such as output2.txt, output3.txt, or any names as you like
 
 ## Write your own keyword file
 List your keywords for each line.
