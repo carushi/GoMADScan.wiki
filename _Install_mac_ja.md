@@ -34,7 +34,8 @@ brew update
 
 
 * [もし一行目でエラーが発生したら](#Error1)
-* 途中でXcodeのdeveloper toolのインストールが求められたら、OKしてインストールしてください。
+* 途中でXcodeのdeveloper toolのインストールが求められたら、OKしてインストールしてください
+ * OS X v10.6 (Snow Leopards)以前の場合、App storeからXcodeをインストールが必要となることがあります。サイズが大きいアプリなのでご注意ください。
 * [もしbrew doctorでWarningが出たら](#Error2)
 
 #### <u>3 Homebrewを使って必要なソフトウェアのインストール</u>
@@ -71,7 +72,7 @@ go get github.com/carushi/GoMADScan
 ```
 ~/go/bin/GoMADScan
 ```
-もしくはGoMADScanという名前の実行ファイルを検索してダブルクリックしてください。
+もしくはGoMADScanという名前の実行ファイルをファインダーから検索してダブルクリックしてください。
 
 ---
 
