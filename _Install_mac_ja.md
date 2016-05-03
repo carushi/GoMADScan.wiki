@@ -130,30 +130,30 @@ go get github.com/carushi/GoMADScan
 ```
 cd $GOPATH/src/github.com/mattn/
 rm -rf go-gtk
-$ git clone https://github.com/mattn/go-gtk
-$ cd go-gtk
-$ rm .gitmodules
-$ make
-$ go get github.com/carushi/GoMADScan
+git clone https://github.com/mattn/go-gtk
+cd go-gtk
+rm .gitmodules
+make
+go get github.com/carushi/GoMADScan
 ```
 rmはファイルを消すコマンドですので、打ち間違いがないか十分に確認してから実行してください。
 
 * さらにうまくいかない場合
 
 ```
-$ cd $GOPATH/src/github.com/mattn/
-$ rm -rf go-gtk
-$ git clone https://github.com/mattn/go-gtk
-$ cd go-gtk
-$ echo "[submodule \"docs\"]
+cd $GOPATH/src/github.com/mattn/
+rm -rf go-gtk
+git clone https://github.com/mattn/go-gtk
+cd go-gtk
+echo "[submodule \"docs\"]
 	path = docs
 	url = https://github.com/mattn/go-gtk.git
 	branch = gh-pages" > .gitmodules
 ↑４行同時に貼付ける
-$ git submodule update --init --recursive
-$ git submodule sync
-$ make
-$ go get github.com/carushi/GoMADScan
+git submodule update --init --recursive
+git submodule sync
+make
+go get github.com/carushi/GoMADScan
 ```
 
 これらのコマンドを実行してもインストールがうまくいかない場合は
