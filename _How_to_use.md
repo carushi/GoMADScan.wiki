@@ -8,7 +8,7 @@
 
 These files are located in the source directory.
 * Usually it is $GOPATH/src/github.com/carushi/GoMADScan/data.
-* If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan/data.
+* If you follow [developer's instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan/data.
 * You can see the message "GoMADScan found 1 modification sites." in the text box.
 
 ## Try with PhosphoSitePlus database
