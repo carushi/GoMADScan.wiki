@@ -82,8 +82,7 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
  * such as output2.txt, output3.txt, or any other names as you like
 
 ## Write your own keyword file
-List your keywords for each line.
-(Here is an example.)
+List your keywords as follows.
 ```
 Ras
 Rab
