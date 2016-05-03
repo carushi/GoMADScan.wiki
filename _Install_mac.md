@@ -81,7 +81,7 @@ export GOPATH=~/go
 rm -rf ~/go/src/github.com/carushi/GoMADScan
 go get github.com/carushi/GoMADScan
 ```
-Then, a newer GoMADScan will be installed at the same location.
+A newer GoMADScan will be installed at the same location.
 At the same time, files in data folder of GoMADScan will be initialized.
 
 ---
