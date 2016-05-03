@@ -20,7 +20,8 @@
 * Or click an icon of magnifying glass at the top right of the screen, and search "Terminal" on Spotlight.
 
 #### <u>2 Install Homebrew</u>
-* Copy & paste the commands shown below into Terminal, then run it with typing an <enter> button.
+* Copy & paste the commands shown below into Terminal, then run it by typing an \<enter\> button.
+* If your password is required, please type it although it does not appear in the screen.
 * Although you can use Macports instead of Homebrew, it is better to use either of them.
 
 ```
