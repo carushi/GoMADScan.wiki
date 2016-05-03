@@ -23,8 +23,11 @@ Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download
 ### Example
 
 1. <b>Start MADscan</b>
-	* Type "GoMADScan" in your terminal
-	* Or click "GoMADScan" binary file in $GOPATH/bin/GoMADScan.
+	* Type a command as below.
+```
+~/go/bin/GoMADScan
+```
+	* If you set $GOPATH, type "$GOPATH/bin/GoMADScan".
 2. <b>Choose input (database) file</b>
 	* default: MADscan/data/Sample\_modification\_site
 	* tab or character delimited file (specified in ``Select delimiter'' button)
