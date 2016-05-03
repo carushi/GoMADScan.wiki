@@ -34,8 +34,8 @@ We show example modification types stored in PhosphoSitePlus:
 ```
 ~/go/bin/GoMADScan
 ```
+Or type "$GOPATH/bin/GoMADScan".
 
-        * Or "$GOPATH/bin/GoMADScan".
 2. <b>Choose input (database) file</b>
 	* default: MADscan/data/Sample\_modification\_site
 	* format: tab or character delimited file (specified in ``Select delimiter'' button)
