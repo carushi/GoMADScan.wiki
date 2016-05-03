@@ -35,7 +35,7 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
 
 <b>1 Start MADscan</b>
  * Open "Terminal" (see [Install](https://github.com/carushi/GoMADScan/wiki/_Install_mac)).
- * Type a command as below and <enter> button.
+ * Type a command as below and an \<enter\> button.
 
 ```
 ~/go/bin/GoMADScan
@@ -46,12 +46,15 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
  * Default: MADscan/data/Sample\_modification\_site
  * Format: tab or character delimited file (specified in ``Select delimiter'' button)
  * Select <b>PhosphoSitePlus dataset</b> (decompressed, not .gz file) from "Choose input button".
+
 <b>3 Choose keyword file</b>
  * Default: MADscan/data/Ras\_gene\_list.txt
  * Format: one keyword in a single line such as the sample of Ras\_gene\_list.txt.
+
 <b>4 Choose output file</b>
  * Default: MADscan/data/output.txt
  * You can also specify any file name at the text box (at the right side of "Choose output file" button).
+
 <b>5 Set column position</b>
  * 0: search all columns, 1: search 1st column, ...
  * Default: extract the lines including one of the keywords at any column
@@ -62,12 +65,16 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
   * Organism name at the 7th column
   * Domain name at the 9th column
   * etcetc...
+
 <b>6 Check more options for more flexible search</b>
         * "Ignore lower/upper case"
         * "Partial matching or Perfect matching"
+
 <b>7 Push Run button</b>
+
 <b>8 See the result</b>
  * Find output file from Finder or Spotlight (an icon of magnifying glass) and open it.
+
 <b>9 Change the name of output file for rescanning</b>
  * to save your result
  * such as output2.txt, output3.txt, or any other names as you like
