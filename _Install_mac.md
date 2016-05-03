@@ -77,6 +77,7 @@ Or find an executable file "GoMADScan".
 #### <u>7 Reinstall a newer GoMADScan</u>
 
 ```
+export GOPATH=~/go
 rm -rf ~/go/src/github.com/carushi/GoMADScan
 go get github.com/carushi/GoMADScan
 ```
