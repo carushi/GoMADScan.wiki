@@ -75,7 +75,7 @@ go get github.com/carushi/GoMADScan
 ```
 もしくはGoMADScanという名前の実行ファイルをファインダーから検索してダブルクリックしてください。
 
-#### <u>7 GoMADScanの再インストール</u>
+#### GoMADScanの再インストール
 新しいバージョンのGoMADScanを再びインストールする場合には
 ```
 export GOPATH=~/go
