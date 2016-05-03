@@ -6,10 +6,10 @@
 2. Sample\_modification\_site as input
 3. output.txt as output.
 
-These files are located in the source directory.
-* Usually it is $GOPATH/src/github.com/carushi/GoMADScan/data.
-* If you follow [developer's instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan/data.
 * You can see a message "GoMADScan found 1 modification sites." in the text box.
+* These files are located in "~/go/src/github.com/carushi/GoMADScan/data".
+* They are also found in the search result of Finder or Spotlight 
+ * e.g.) Click an icon of magnifying glass and search "output.txt") 
 
 ## Try with PhosphoSitePlus database
 
@@ -27,7 +27,7 @@ We show example modification types stored in PhosphoSitePlus:
 
 ### Example
 
-1. <b>Start MADscan</b>
+1 <b>Start MADscan</b>
  * Open "Terminal" (see [Install](https://github.com/carushi/GoMADScan/wiki/_Install_mac)).
  * Type a command as below and <enter> button.
 
@@ -36,17 +36,17 @@ We show example modification types stored in PhosphoSitePlus:
 ```
  * Or type "$GOPATH/bin/GoMADScan".
 
-2. <b>Choose input (database) file</b>
+2 <b>Choose input (database) file</b>
  * Default: MADscan/data/Sample\_modification\_site
  * Format: tab or character delimited file (specified in ``Select delimiter'' button)
  * Select <b>PhosphoSitePlus dataset</b> (decompressed, not .gz file) from "Choose input button".
-3. <b>Choose keyword file</b>
+3 <b>Choose keyword file</b>
  * Default: MADscan/data/Ras\_gene\_list.txt
  * Format: one keyword in a single line such as the sample of Ras\_gene\_list.txt.
-4. <b>Choose output file</b>
+4 <b>Choose output file</b>
  * Default: MADscan/data/output.txt
  * You can also specify any file name at the text box (at the right side of "Choose output file" button).
-5. <b>Set column position</b>
+5 <b>Set column position</b>
  * 0: search all columns, 1: search 1st column, ...
  * Default: extract the lines including one of the keywords at any column
  * PhosphoSitePlus database has the information of
@@ -56,13 +56,13 @@ We show example modification types stored in PhosphoSitePlus:
   * Organism name at the 7th column
   * Domain name at the 9th column
   * etcetc...
-6. <b>Check more options for more flexible search</b>
+6 <b>Check more options for more flexible search</b>
         * "Ignore lower/upper case"
         * "Partial matching or Perfect matching"
-7. <b>Push Run button</b>
-8. <b>See the result</b>
+7 <b>Push Run button</b>
+8 <b>See the result</b>
  * Find output file from Finder or Spotlight (an icon of magnifying glass) and open it.
-9. <b>Change the name of output file for rescanning</b>
+9 <b>Change the name of output file for rescanning</b>
  * to save your result
  * such as output2.txt, output3.txt, or any other names as you like
 
