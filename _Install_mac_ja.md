@@ -26,9 +26,9 @@
 
 
 ```
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
-$ brew doctor
-$ brew update
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
+brew doctor
+brew update
 ```
 
 
@@ -40,12 +40,12 @@ $ brew update
 #### <u>3 Homebrewを使って必要なソフトウェアのインストール</u>
 
 ```
-$ brew install git
-$ brew install go
-$ brew install pkgconfig
-$ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
-$ brew install gtk+
-$ brew install gtksourceview #go-gtkが完全にコンパイルされないだけなのでなくてもよい
+brew install git
+brew install go
+brew install pkgconfig
+export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+brew install gtk+
+brew install gtksourceview #go-gtkが完全にコンパイルされないだけなのでなくてもよい
 ```
 
 * [もしエラーが発生したら](#Error3)
@@ -54,14 +54,14 @@ $ brew install gtksourceview #go-gtkが完全にコンパイルされないだ�
 
 * GOPATHという、go getコマンドによってダウンロードしたライブラリが入る先を設定します。
 ```
-$ mkdir ~/go
-$ export GOPATH=~/go
+mkdir ~/go
+export GOPATH=~/go
 ```
 
 #### <u>5 GoMADScanのインストール</u>
 
 ```
-$ go get github.com/carushi/GoMADScan
+go get github.com/carushi/GoMADScan
 ```
 
 * [もしエラーが発生したら](#Error4)
@@ -69,7 +69,7 @@ $ go get github.com/carushi/GoMADScan
 #### <u>6 GoMADScanの実行</u>
 
 ```
-$ ~/go/bin/GoMADScan
+~/go/bin/GoMADScan
 ```
 もしくはGoMADScanという名前の実行ファイルを検索してダブルクリックしてください。
 
@@ -111,8 +111,8 @@ rmはファイルを消すコマンドですので、打ち間違いがないか
 
 * Homebrew以外の手段によって既にインストールされているソフトウェアがあった場合
 ```
-$ brew unlink xx
-$ brew install xx
+brew unlink xx
+brew install xx
 ```
 と入力することで、Homebrewによってインストールされたものを優先的に使うことができます。
 
@@ -120,16 +120,16 @@ $ brew install xx
 * go getコマンドがgo-gtkのダウンロードでエラーを出した場合
 
 ```
-$ cd $GOPATH/src/github.com/mattn/go-gtk
-$ make
-$ go get github.com/carushi/GoMADScan
+cd $GOPATH/src/github.com/mattn/go-gtk
+make
+go get github.com/carushi/GoMADScan
 ```
 
 * さらにうまくいかない場合
 
 ```
-$ cd $GOPATH/src/github.com/mattn/
-$ rm -rf go-gtk
+cd $GOPATH/src/github.com/mattn/
+rm -rf go-gtk
 $ git clone https://github.com/mattn/go-gtk
 $ cd go-gtk
 $ rm .gitmodules
