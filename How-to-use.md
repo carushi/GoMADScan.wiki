@@ -42,6 +42,8 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
 ```
  * Or type "$GOPATH/bin/GoMADScan".
 
+![](https://github.com/carushi/GoMADScan/image/window.png)
+
 <b>2 Choose input (database) file</b>
  * Default: Sample\_modification\_site
  * Format: tab or character delimited file (specified in ``Select delimiter'' button)
