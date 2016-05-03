@@ -3,7 +3,7 @@
 <b>Push Run button</b>, then GoMADScan does a word scanning using these files:
 
 1. Ras\_gene\_list.txt as keyword
-2. Sample\_gene\_list.txt as input
+2. Sample\_modification\_site as input
 3. output.txt as output.
 
 These files are located in the source directory.
