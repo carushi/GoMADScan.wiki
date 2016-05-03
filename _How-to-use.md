@@ -69,9 +69,10 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
   * etcetc...
 
 <b>6 Check more options for more flexible search</b>
-        * "Case-insensitive (lower and upper)"
-          * Default: case-sensitive
-        * "Partial matching or Perfect matching"
+ * "Case-insensitive (lower and upper)"
+  * Default: case-sensitive
+ * "Partial matching or Perfect matching"
+  * Default: Perfect matching
 
 <b>7 Push Run button</b>
 
