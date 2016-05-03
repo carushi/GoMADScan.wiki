@@ -1,12 +1,12 @@
 ## Just try!
 
-<b>Push run button</b>, then GoMADScan will take place a word scanning using these files:
+<b>Push run button</b>, then GoMADScan does a word scanning using these files:
 
 1. Ras\_gene\_list.txt as keyword
 2. Sample\_gene\_list.txt as input
 3. output.txt as output.
 
-The files are located in the source directory.
+These files are located in the source directory.
 * Usually it is $GOPATH/src/github.com/carushi/GoMADScan/data.
 * If you follow [my instruction](https://github.com/carushi/GoMADScan/wiki/_Install_mac_ja), they must be in /Users/(username)/go/src/github.com/carushi/GoMADScan/data.
 * You can see the message "GoMADScan found 1 modification sites." in the text box.
