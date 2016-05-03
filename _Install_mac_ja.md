@@ -78,9 +78,12 @@ go get github.com/carushi/GoMADScan
 新しいバージョンのGoMADScanを再びインストールする場合には
 ```
 rm -rf ~/go/src/github.com/carushi/GoMADScan
-~/go/bin/GoMADScan
+go get github.com/carushi/GoMADScan
 ```
-もしくはGoMADScanという名前の実行ファイルをファインダーから検索してダブルクリックしてください。
+と入力してください。古いものが消去されて、新しいバージョンが入ります。
+
+その際dataフォルダーに入っていたファイルも消えてしまいますのでご注意ください。
+
 ---
 
 
