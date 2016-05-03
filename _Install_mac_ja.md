@@ -35,8 +35,8 @@ brew update
 
 * [もし一行目でエラーが発生したら](#Error1)
 * 途中でXcodeのdeveloper toolのインストールが求められたら、OKしてインストールしてください
- * OS X v10.6 (Snow Leopards)以前の場合、App storeからXcodeをインストールが必要となることがあります。
- * サイズの大きい（数GB）アプリなのでご注意ください。
+ * OS X v10.6 (Snow Leopard)以前の場合、App storeからXcodeをインストールが必要となることがあります。
+ * サイズの大きい（数GB以上）アプリなのでご注意ください。
 * [もしbrew doctorでWarningが出たら](#Error2)
 
 #### <u>3 Homebrewを使って必要なソフトウェアのインストール</u>
