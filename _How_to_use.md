@@ -1,6 +1,6 @@
 ## Just try!
 
-<b>Push run button</b>, then GoMADScan does a word scanning using these files:
+<b>Push Run button</b>, then GoMADScan does a word scanning using these files:
 
 1. Ras\_gene\_list.txt as keyword
 2. Sample\_gene\_list.txt as input
@@ -22,18 +22,18 @@ Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download
 
 ### Example
 
-1. Start MADscan
+1. <b>Start MADscan</b>
 	* Type "GoMADScan" in your terminal
 	* Or click "GoMADScan" binary file in $GOPATH/bin/GoMADScan.
-2. Choose input (database) file
+2. <b>Choose input (database) file</b>
 	* default: MADscan/data/Sample\_modification\_site
 	* tab or character delimited file (specified in ``Select delimiter'' button)
-3. Choose output file 
+3. <b>Choose output file</b>
 	* default: MADscan/data/output.txt
-4. Choose keyword file
+4. <b>Choose keyword file</b>
 	* default: MADscan/data/Ras\_gene\_list.txt
 	* It should contain each keyword in a single line such as the sample of Ras gene list.
-5. Set column position
+5. <b>Set column position</b>
 	* 0: search all columns, 1: search 1st column, ...
         * PhosphoSitePlus database has the information of
           * protein name at the 1st column
@@ -42,9 +42,9 @@ Firstly, please download PhosphoSitePlus database from [PhosphoSitePlus download
           * organism name at the 7th column
           * domain name at the 9th column
           * etcetc...
-6. Check "Ignore lower/upper case" or "Partial matching" for more flexible search.
-7. Push Run button!
-8. For rescanning, please change the name of output file
+6. <b>Check "Ignore lower/upper case" or "Partial matching"</b> for more flexible search.
+7. <b>Push Run button</b>
+8. <b>Change the name of output file for rescanning</b>
           * such as output2.txt, output3.txt, or any names as you like
 
 ## Write your own keyword file
