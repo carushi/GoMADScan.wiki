@@ -63,12 +63,12 @@ Or type "$GOPATH/bin/GoMADScan".
 8. <b>See the result</b>
  * Find output file from Finder or Spotlight (an icon of magnifying glass) and open it.
 9. <b>Change the name of output file for rescanning</b>
- * such as output2.txt, output3.txt, or any names as you like
+ * to save your result
+ * such as output2.txt, output3.txt, or any other names as you like
 
 ## Write your own keyword file
 List your keywords for each line.
-(Here is an example.
-)
+(Here is an example.)
 ```
 Ras
 Rab
