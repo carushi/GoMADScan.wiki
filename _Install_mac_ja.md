@@ -78,6 +78,7 @@ go get github.com/carushi/GoMADScan
 #### <u>7 GoMADScanの再インストール</u>
 新しいバージョンのGoMADScanを再びインストールする場合には
 ```
+export GOPATH=~/go
 rm -rf ~/go/src/github.com/carushi/GoMADScan
 go get github.com/carushi/GoMADScan
 ```
