@@ -17,32 +17,34 @@
 
 #### <u>1 Run Terminal</u>
 * Application -> Utility -> Terminal
-* Or click an icon of magnifying glass and search "Terminal" on Spotlight.
+* Or click an icon of magnifying glass at the top right of the screen, and search "Terminal" on Spotlight.
 
 #### <u>2 Install Homebrew</u>
-* Copy & paste the commands shown belaw into Terminal (except for the character $), then run it with typing the enter button.
+* Copy & paste the commands shown below into Terminal, then run it with typing an <enter> button.
 * Although you can use Macports instead of Homebrew, it is better to use either of them.
 
 ```
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
-$ brew doctor
-$ brew update
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
+brew doctor
+brew update
 ```
 
 
 * [If an error occurs at the 1st line](#Error1)
 * Please download a developer tool of Xcode when required.
+ * For OS X v10.6 or before, you may need to install "Xcode" from App store.
+ * Xcode requires a large size of disk space.
 * [If "brew doctor" outputs Warning](#Error2)
 
 #### <u>3 Install applications using Homebrew</u>
 
 ```
-$ brew install git
-$ brew install go
-$ brew install pkgconfig
-$ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
-$ brew install gtk+
-$ brew install gtksourceview #only required for complete compilation of go-gtk
+brew install git
+brew install go
+brew install pkgconfig
+export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+brew install gtk+
+brew install gtksourceview #only required for complete compilation of go-gtk
 ```
 
 * [If an error occurs](#Error3)
@@ -51,14 +53,14 @@ $ brew install gtksourceview #only required for complete compilation of go-gtk
 
 * Set up GOPATH, which is the destination of libraries downloaded by "go get" command.
 ```
-$ mkdir ~/go
-$ export GOPATH=~/go
+mkdir ~/go
+export GOPATH=~/go
 ```
 
 #### <u>5 Install GoMADScan</u>
 
 ```
-$ go get github.com/carushi/GoMADScan
+go get github.com/carushi/GoMADScan
 ```
 
 * [If an error occurs](#Error4)
@@ -66,12 +68,22 @@ $ go get github.com/carushi/GoMADScan
 #### <u>6 Run GoMADScan</u>
 
 ```
-$ ~/go/bin/GoMADScan
+~/go/bin/GoMADScan
 ```
-Or find an executable file named GoMADScan.
+Or find an executable file "GoMADScan".
 
 ---
 
+#### <u>7 Reinstall a newer GoMADScan</u>
+
+```
+rm -rf ~/go/src/github.com/carushi/GoMADScan
+go get github.com/carushi/GoMADScan
+```
+Then, a newer GoMADScan will be installed at the same location.
+At the same time, files in data folder of GoMADScan will be initialized.
+
+---
 
 <h>
 ####<a name="Error1">Error handling (Install homebrew)</a>
