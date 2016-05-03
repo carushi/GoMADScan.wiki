@@ -35,11 +35,11 @@ Then click the downloaded file (.gz) for decompressionto The downloaded file was
 	* default: MADscan/data/Sample\_modification\_site
         * select downloaded PhosphoSitePlus dataset from "Choose input button".
 	* tab or character delimited file (specified in ``Select delimiter'' button)
-3. <b>Choose output file</b>
-	* default: MADscan/data/output.txt
-4. <b>Choose keyword file</b>
+3. <b>Choose keyword file</b>
 	* default: MADscan/data/Ras\_gene\_list.txt
 	* It should contain each keyword in a single line such as the sample of Ras gene list.
+4. <b>Choose output file</b>
+	* default: MADscan/data/output.txt
 5. <b>Set column position</b>
 	* 0: search all columns, 1: search 1st column, ...
         * PhosphoSitePlus database has the information of
