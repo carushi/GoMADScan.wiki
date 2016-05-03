@@ -99,31 +99,32 @@ This proccess will give USER a permission to access the target directory, then H
 
 ####<a name="Error3">Error handling (brew install)</a>
 
-* At the case a library x was not installed (or a message such as "Installed" did not appear) although you run a command "brew install x",
+* At the case a library x was not installed (or a message such as "Installed" did not appear) although you run a command "brew install x", run a command below
 
 ```
 rm -rf /usr/local/.git
 ```
-と入力してから再度brew installを入力してみてください。
-rmはファイルを消すコマンドですので、打ち間違いがないか十分に確認してから実行してください。
+and rerun brew install command.
+"rm" is the command to remove files and please be careful not to mistype it.
 
-* Homebrew以外の手段によって既にインストールされているソフトウェアがあった場合
+* If there is any software application installed already not by Homebrew,
 ```
 $ brew unlink xx
 $ brew install xx
 ```
-と入力することで、Homebrewによってインストールされたものを優先的に使うことができます。
+Type above commands, then you can preferentially use one which was installed by Homebrew.
 
-####<a name="Error4">エラー対処（go get）</a>
-* go getコマンドがgo-gtkのダウンロードでエラーを出した場合
+####<a name="Error4">Error handling (go get)</a>
+* If an error occurs at the process of installing go-gtk in "go get" command,
 
 ```
 $ cd $GOPATH/src/github.com/mattn/go-gtk
 $ make
 $ go get github.com/carushi/GoMADScan
 ```
+Type above commands.
 
-* さらにうまくいかない場合
+* If it still fails,
 
 ```
 $ cd $GOPATH/src/github.com/mattn/
@@ -134,9 +135,9 @@ $ rm .gitmodules
 $ make
 $ go get github.com/carushi/GoMADScan
 ```
-rmはファイルを消すコマンドですので、打ち間違いがないか十分に確認してから実行してください。
+"rm" is the command to remove files and please be careful not to mistype it.
 
-* さらにうまくいかない場合
+* If it still fails,
 
 ```
 $ cd $GOPATH/src/github.com/mattn/
@@ -147,13 +148,11 @@ $ echo "[submodule \"docs\"]
 	path = docs
 	url = https://github.com/mattn/go-gtk.git
 	branch = gh-pages" > .gitmodules
-↑４行同時に貼付ける
+↑Paste these 4 lines at once.
 $ git submodule update --init --recursive
 $ git submodule sync
 $ make
 $ go get github.com/carushi/GoMADScan
 ```
 
-これらのコマンドを実行してもインストールがうまくいかない場合は
-kawaguchi - rs {at} cb.k.u-tokyo.ac.jpまでご連絡ください。
-また現れたエラーメッセージでウェブ検索をしてみると、対応策が見つかることがあります。
+If you still have an error, please contact the developer (email: "kawaguchi - rs {at} cb.k.u-tokyo.ac.jp").
