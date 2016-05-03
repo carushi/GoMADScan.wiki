@@ -1,6 +1,6 @@
 ## Just try!
 
-<b>Push Run button</b>, then GoMADScan does a word scanning using these files:
+<b>Push Run button</b>, then GoMADScan carries out a word scanning using these files:
 
 1. Ras\_gene\_list.txt as keyword
 2. Sample\_modification\_site as input
@@ -30,7 +30,7 @@ Then click the downloaded file (.gz) for decompressionto The downloaded file was
 ~/go/bin/GoMADScan
 ```
 
-        * If you set $GOPATH, type "$GOPATH/bin/GoMADScan".
+        * Or type "$GOPATH/bin/GoMADScan".
 2. <b>Choose input (database) file</b>
 	* default: MADscan/data/Sample\_modification\_site
         * select downloaded PhosphoSitePlus dataset from "Choose input button".
