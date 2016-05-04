@@ -45,6 +45,8 @@ curl -fsSL https://raw.githubusercontent.com/carushi/GoMADScan/master/install/in
 ```
 If GoMADScan cannot run due to any error, proceed 3-6th process as follows.
 
+--
+
 #### <u>3 Install applications using Homebrew</u>
 
 ```
