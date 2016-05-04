@@ -39,12 +39,13 @@ brew update
  * サイズの大きい（数GB以上）アプリなのでご注意ください。
 * [もしbrew doctorでWarningが出たら](#Error2)
 
-#### <u>3-5 必要なソフトウェアをまとめてインストール</u>
+#### <u>3-6 必要なソフトウェアをまとめてインストールしてGoMADScan起動</u>
 
 ```
 curl -fsSL https://raw.githubusercontent.com/carushi/GoMADScan/master/install/install_mac.sh | sh
+~/go/bin/GoMADScan
 ```
-このプロセスが成功した場合には6に飛んで、GoMADScanを起動してください。
+
 このプロセスでエラーが発生した場合には、以下の3,4,5を参考に進めてください。
 
 #### <u>3 Homebrewを使って必要なソフトウェアのインストール</u>
