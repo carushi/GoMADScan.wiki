@@ -36,7 +36,7 @@ Error: xx already installed
 To install this version, first `brew unlink xx`
 ```
 
-If GoMADScan cannot run due to any error, proceed 3-6th process as follows.
+If GoMADScan cannot run due to any other errors, proceed 3-6th process as follows.
 
 --
 
