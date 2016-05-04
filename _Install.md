@@ -11,6 +11,8 @@ After the installation of gtk+ and Go language, you can download GoMADScan using
 go get github.com/carushi/GoMADScan
 ```
 
+--
+
 ###Requirement for [Install on mac from the beginning](https://github.com/carushi/GoMADScan/wiki/_Install_mac)
 * <b>Homebrew</b> a software application to manage packages shown as below
  * <b>Go language</b>
