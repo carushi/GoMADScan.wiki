@@ -43,7 +43,7 @@ brew update
 curl -fsSL https://raw.githubusercontent.com/carushi/GoMADScan/master/install/install_mac.sh | sh
 ~/go/bin/GoMADScan
 ```
-If you have an error massage, first run "brew unlink xx" and retry above commands.
+If you have an error massage as below, first run "brew unlink xx" and retry above commands.
 
 ```
 Error: xx already installed
