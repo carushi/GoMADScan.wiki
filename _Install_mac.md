@@ -8,7 +8,6 @@
 #### <u>2 Install Homebrew</u>
 * Copy & paste the commands shown below into Terminal, then run it by typing an \<enter\> button.
 * If your password is required, please type it although it does not appear in the screen.
-* Although you can use Macports instead of Homebrew, it is better to use either of them.
 
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
@@ -22,6 +21,7 @@ brew update
  * For OS X v10.6 or before, you may need to install "Xcode" from App store.
  * Xcode requires a large size of disk space (more than several GB in usual).
 * [If "brew doctor" outputs Warning](#Error2)
+* Although you can use Macports instead of Homebrew, it is better to use either of them.
 
 #### <u>3-6 Install applications and GoMADScan at once</u>
 
