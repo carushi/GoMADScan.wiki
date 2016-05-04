@@ -37,6 +37,14 @@ brew update
  * Xcode requires a large size of disk space (more than several GB in usual).
 * [If "brew doctor" outputs Warning](#Error2)
 
+#### <u>3-6 Install applications and GoMADScan at once</u>
+
+```
+curl -fsSL https://raw.githubusercontent.com/carushi/GoMADScan/master/install/install_mac.sh | sh
+~/go/bin/GoMADScan
+```
+If GoMADScan cannot run due to any error, proceed 3-6th process as follows.
+
 #### <u>3 Install applications using Homebrew</u>
 
 ```
