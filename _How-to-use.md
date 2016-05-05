@@ -2,7 +2,7 @@
 
 <b>Push Run button</b>, and GoMADScan carries out a word scanning using these files:
 
-1. Ras\_gene\_list.txt as keyword
+1. Ras\_gene\_synonym.txt as keyword
 1. Sample\_modification\_site as input
 1. output.txt as output
 
@@ -50,8 +50,8 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
  * Select <b>PhosphoSitePlus dataset</b> (decompressed, not .gz file) from "Choose input button".
 
 <b>3 Choose keyword (gene list) file</b>
- * Default: Ras\_gene\_list.txt
- * Format: one keyword in a single line such as the sample of Ras\_gene\_list.txt.
+ * Default: Ras\_gene\_synonym.txt
+ * Format: one keyword in a single line such as the sample of Ras\_gene\_synonym.txt.
 
 <b>4 Choose output file</b>
  * Default: output.txt
