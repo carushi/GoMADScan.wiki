@@ -20,6 +20,7 @@ Then, you can see a message "GoMADScan found 1 modification sites." in the text 
 ## Try with PhosphoSitePlus database
 
 * <b>Download PhosphoSitePlus database </b> from [PhosphoSitePlus download page](http://www.phosphosite.org/staticDownloads.action).
+* You will be required to send your information to PhosphoSitePlus and receive an acceptance.
 * <b>Decompress the downloaded file </b>
  * Convert xx_site_dataset.gz to xx_site_dataset.
  * Click the downloaded file (.gz) for decompression at the case of mac OS X.
